@@ -1,276 +1,240 @@
-<html>
-	<head>
+<!DOCTYPE html>
+<html lang="no">
+<head>
 	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Ved levert fra Holtnes Gård på Rødtangen i Hurum</title>
-	<meta name="description" content="Ved levert fra Holtnes Gård på Rødtangen i Hurum">
-	<meta name="keywords" content="ved,vedsalg,bjørk,fyring,varme,vedkubber,peis,vedpeis,ildpeis,asker,viken,bærum,hurum,oslo,drammen,røyken">
-	<meta name="author" content="badstudio.no">
-	<!--meta name="viewport" content="width=device-width, initial-scale=1.0"-->
+	<meta name="description" content="Tørr bjørk, blandingsved og hardved fra Holtnes Gård i Hurum. Levert med lastebil eller traktor i Hurum, Røyken, Asker og Drammen. Ring 90 08 12 45.">
+	<link rel="icon" href="favicon.ico">
 
-	<!-- t Global site tag (gtag.js) - Google Analytics -->
-	<script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-DXZVF17K81&amp;l=dataLayer&amp;cx=c"></script><script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-84279002-1"></script>
 	<script>
-	if (location.protocol != 'https:')
-	{
-	 location.href = 'https:' + window.location.href.substring(window.location.protocol.length);
+	if (location.protocol === 'http:' && location.hostname !== 'localhost') {
+		location.href = 'https:' + location.href.substring(location.protocol.length);
 	}
-
-	  window.dataLayer = window.dataLayer || [];
-	  function gtag(){dataLayer.push(arguments);}
-	  gtag('js', new Date());
-
-	  gtag('config', 'UA-84279002-1');
 	</script>
-		
-		<script src="/lib/data.js"></script>
 
-<link href="https://fonts.googleapis.com/css?family=Bree+Serif|Lora|Merriweather" rel="stylesheet"> 
+	<!-- Google Analytics (GA4) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-DXZVF17K81"></script>
+	<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	gtag('config', 'G-DXZVF17K81');
+	</script>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+
+
 <style>
-	* {margin: 0; padding: 0;}
-
-	html,body {
-		height:100%;
-		width: 100%;
-		display: flex;
+	:root {
+		--bg: #f6f0e4;
+		--card: #fffaf0;
+		--text: #2f2a24;
+		--muted: #6b6155;
+		--accent: #7b5a36;
+		--accent-dark: #5c4226;
+		--line: #e4d8c2;
+		--notice: #f2dd9b;
 	}
+	* { box-sizing: border-box; }
+	html { -webkit-text-size-adjust: 100%; }
 	body {
-		margin: 0 auto;
-		width: 100%;
-		font-family: 'Merriweather', serif;
-		background: url(img/Forests_Birch_Trees_Trunk_tree_534186_2560x1440.jpg);
-		margin-left: auto;
-		margin-right: auto;
-		text-align: center;
+		margin: 0;
+		background: var(--bg);
+		color: var(--text);
+		font-family: 'Merriweather', Georgia, serif;
+		font-size: 17px;
+		line-height: 1.6;
 	}
+	h1, h2, h3 { font-family: 'Bree Serif', Georgia, serif; font-weight: 400; line-height: 1.2; margin: 0 0 .5em; }
+	a { color: var(--accent); }
+	img { max-width: 100%; display: block; }
 
-	#page {
-		height: 100%;
-		width: 50%;
-    		min-width: 900px;
-    		margin: 0 auto;
-    		margin-left: auto;
-    		margin-right: auto;
-		min-height: 780px;
+	.wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+	/* Toppfelt */
+	.top { background: var(--card); border-bottom: 1px solid var(--line); }
+	.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px; }
+	.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
+	.brand img { width: 44px; height: 44px; }
+	.brand strong { font-family: 'Bree Serif', serif; font-weight: 400; font-size: 1.35em; display: block; line-height: 1.1; }
+	.brand span { font-size: .8em; color: var(--muted); }
+
+	.call {
+		display: inline-flex; align-items: center; gap: .5em;
+		background: var(--accent); color: #fff; text-decoration: none;
+		font-weight: 700; padding: .6em 1.1em; border-radius: 6px; white-space: nowrap;
 	}
+	.call:hover, .call:focus { background: var(--accent-dark); }
+	.call svg { width: 1.1em; height: 1.1em; fill: currentColor; }
+	.call.big { font-size: 1.25em; padding: .75em 1.4em; }
 
+	/* Melding (slås av/på i HTML-en) */
+	.melding { background: var(--notice); }
+	.melding p { margin: 0; padding: 14px 20px; max-width: 760px; margin: 0 auto; font-weight: 700; text-align: center; }
 
-	#column {
-		margin-left: auto;
-    		margin-right: auto;
-		width: 80%;
-		max-width: 800px;
-		height: 100%;
-		text-align: left;
-		background: #ffecb4;
-		border-style: solid;
-		border-color: #805500;
-    	border-width: 0px 4px 0px 2px;
-	}
-	a {
-		color: #BC6600;
-	}
+	/* Hero */
+	.hero { position: relative; }
+	.hero img { width: 100%; height: clamp(208px, 44vw, 496px); object-fit: cover; object-position: 70% 58%; }
 
-	.elem {
-		float: left;
-		font-size: 0.95em;
-		padding-top: 1em;
-		padding-left: 2em;
-		width: 40%;
-		min-width: 260px;
-	}
+	.intro { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 28px; margin: -60px auto 0; position: relative; }
+	.intro h1 { font-size: clamp(1.6em, 4.5vw, 2.2em); }
+	.intro .lead { font-size: 1.05em; margin: 0 0 1.2em; }
+	.intro .note { color: var(--muted); font-size: .85em; margin: .9em 0 0; }
 
-	.elem img {
-		display: block;
-		width: 100%;
-		margin-top: 1em;
-		border-style: solid;
-		border-color: rgba(50, 50, 50, .5);;
-    	border-width: 1px;
-	}
+	/* Seksjoner */
+	section { padding: 36px 0 8px; }
+	section h2 { font-size: 1.6em; border-bottom: 2px solid var(--line); padding-bottom: .25em; }
 
-	.wide {
-		width: 74%;
-	}
-	.exwide {
-		width: 90%;
-	}
+	.steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); counter-reset: s; }
+	.steps li { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; counter-increment: s; font-size: .92em; }
+	.steps li::before { content: counter(s); display: inline-grid; place-items: center; width: 1.8em; height: 1.8em; border-radius: 50%; background: var(--accent); color: #fff; font-family: 'Bree Serif', serif; margin-bottom: .4em; }
+	.steps strong { display: block; }
 
-	.narrow {
-		width: 20%;
-		min-width: 150px;
-		margin-top: 2em;
-		font-size: 0.9em;
-		text-align: right;
-	}
+	table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; font-size: .92em; }
+	th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+	th { background: #efe3cc; font-weight: 700; }
+	tr:last-child td { border-bottom: 0; }
+	td:last-child, th:last-child { text-align: right; }
+	.small { font-size: .85em; color: var(--muted); }
 
-	.bottom {
-		position: fixed;
-		bottom: 0;
-		/*left: 0;*/
-		/*width: 100%;*/
+	.photos { display: grid; gap: 12px; grid-template-columns: 2fr 3fr; margin-top: 1em; }
+	.photos img { width: 100%; height: 100%; object-fit: cover; border-radius: 8px; }
+	@media (max-width: 560px) { .photos { grid-template-columns: 1fr; } }
+	.wide-photo { margin: 0 0 1.2em; }
+	.wide-photo img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 60%; border-radius: 8px; }
+	.wide-photo figcaption { font-size: .85em; color: var(--muted); margin-top: .4em; }
 
-		margin-top: 1em;
-		padding-bottom: 2em;
-		/*background-color: #CCC;*/
-	}
+	/* Bunn */
+	footer { margin-top: 48px; background: #3a3128; color: #efe6d6; padding: 32px 0 110px; font-size: .92em; }
+	footer a { color: #f2dd9b; }
+	footer .big { font-size: 1.5em; font-family: 'Bree Serif', serif; color: #fff; text-decoration: none; }
 
-	@media screen and (max-height: 720px) {
-		.bottom {
-			position: relative;
+	/* Fast ring-knapp på mobil */
+	.callbar { display: none; }
+	@media (max-width: 640px) {
+		body { font-size: 16px; }
+		.top .call { display: none; }
+		.intro { margin-top: -30px; padding: 20px; }
+		.callbar {
+			display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+			padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+			background: rgba(246, 240, 228, .96); border-top: 1px solid var(--line);
 		}
-		/*#column {
-			min-height: 900px;
-		}
-		#page {
-			min-height: 900px;
-		}*/
+		.callbar .call { flex: 1; justify-content: center; font-size: 1.15em; padding: .8em; }
 	}
-	@media screen and (max-width: 812px) {
-		zoom: 1.0;
-		.bottom {
-			position: relative;
-		}
-		#column {
-			margin-left: 0;
-			width: 94%;
-		}
-		#page {
-			min-height: 980px;
-		}
-		.elem {
-			width: 80%;
-		}
-		.narrow {
-			margin-top: 0em;
-		}
-		.title {
-			margin-bottom: 0em;
-		}
-	}
-
-	.title {
-		margin-top: 0.5em;
-		margin-left: 1em;
-		padding: 0;
-		font-family: 'Bree Serif', serif;
-		font-size: 2em;
-		margin-bottom: 1em;
-	}
-
-	.subtitle {
-		font-size: 0.7em;
-		color: #999;
-	}
-	.under {
-		text-decoration: underline;
-	}
-	.split {
-		margin-left: 1em;
-		margin-right: 1em;
-	}
-	.down {
-		font-size: 0.9em;
-		color: #666;
-	}
-
-	table {
-		font-size: 0.8em;
-		color: #333;
-		margin-top: 1em;
-		margin-bottom: 1em;
-	}
-
-	th {
-		text-align: left;
-		font-weight: bold;
-		background-color: #ffd9b3;
-
-	}
-	th, td {
-		padding: 4px;
-		padding-right: 2em;
-		vertical-align: top;
-	}
+	@media (min-width: 641px) { footer { padding-bottom: 32px; } }
 </style>
 </head>
 
-<body cz-shortcut-listen="true">
-	<div id="page">
-		<div id="column">
-			<div class="elem title exwide">
-				<img src="img/fireplace-icon.png" style="width: 48px;float:left;border: 0;margin-right: 10px;margin-top: 10px;" />
-				Ved levert fra Holtnes Gård<br>
-				<span class="subtitle">Asker - Drammen - Hurum - Røyken</span>
-			</div>
-			<div id="data-melding-topp">
-				<!--div class="elem title wide" style="color:#a3241d;background-color:#fcc603;width:80%">
-				Vi er tomme for ved i &aring;r - salget av t&oslash;rr ved starter h&oslash;sten 2022
-				</div-->
-				<!--div class="elem title wide" style="color:#a3241d;background-color:#fcc603;width:80%">
-				Midlertidig stans i mottak av nye bestillinger grunnet stor pågang
-				</div-->
-				<!--div class="elem title wide" style="color:#a3241d;background-color:#fcc603;width:80%">
-				Stans i mottak av nye bestillinger da vi er utsolgt
-				</div-->
-			</div>
-			<div class="elem">
-				<span style="font-size: 1.1em;">
-					<span class="down">tlf</span>&nbsp; 90 08 12 45 <br/><a href="mailto:post@holtnesved.no">post@holtnesved.no</a></span>
-				<br/><br/>
-				Vi leverer ved fra Holtnes Gård på Rødtangen i Hurum.
-				Vi har drevet med vedproduksjon i over 30 år. Veden blir lagret inne.
-			</div>
-			<div class="elem">
-				<img src="img/plasthall1000x556.jpg" style="width: 320px;" />
-			</div>
-			<div class="elem">
-				<span class="under">Prisliste</span>
-				<table id="#DATA-PRISLISTE">
-					<tr><th>Type</th><th>Vedstørrelse</th><th>Pris kr</th></tr>
-					<!--tr><td>Bjørk</td><td>25 cm</td><td>2500,-</td></tr>
+<body>
+	<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+		<symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></symbol>
+	</svg>
+
+	<header class="top">
+		<div class="wrap">
+			<a class="brand" href="/">
+				<img src="img/fireplace-icon.png" alt="">
+				<span><strong>Holtnes Gård</strong><span>Ved fra Rødtangen i Hurum</span></span>
+			</a>
+			<a class="call" href="tel:+4790081245"><svg><use href="#phone"/></svg>90 08 12 45</a>
+		</div>
+	</header>
+
+	<!-- MELDING: fjern kommentartegnene rundt linjen under for å vise en beskjed øverst på siden.
+	<div class="melding"><p>Vi er utsolgt for i år. Salget av tørr ved starter igjen til høsten.</p></div>
+	-->
+
+	<!-- HERO: bytt til et bredt bilde av gården (liggende, minst 2000 px bredt), f.eks. img/holtnes-gard.jpg -->
+	<div class="hero">
+		<img src="img/gard-vinter.jpg" alt="Vintermorgen på Holtnes Gård, med storsekker med ved langs gårdsveien">
+	</div>
+
+	<main class="wrap">
+		<div class="intro">
+			<h1>Tørr ved fra gården, levert med lastebil</h1>
+			<p class="lead">Vi har drevet med vedproduksjon på Holtnes Gård i over 30 år. Veden lagres inne og leveres i Hurum, Røyken, Asker og Drammen.</p>
+			<a class="call big" href="tel:+4790081245"><svg><use href="#phone"/></svg>Ring 90 08 12 45</a>
+			<p class="note">Bestilling skjer på telefon. Vi avtaler mengde, vedtype og leveringsdag når du ringer.</p>
+		</div>
+
+		<section id="bestilling">
+			<h2>Slik bestiller du</h2>
+			<ol class="steps">
+				<li><strong>Ring oss</strong>Si hvor mye og hvilken ved du vil ha, og hvor den skal leveres.</li>
+				<li><strong>Vi avtaler levering</strong>Vi leverer med tippbil eller traktor, opptil 6 enheter à 1600 liter pr lass.</li>
+				<li><strong>Betal ved levering</strong>Oppgjør med bankkort i bankterminal.</li>
+			</ol>
+		</section>
+
+		<section id="priser">
+			<h2>Priser</h2>
+			<table>
+				<thead><tr><th>Type</th><th>Lengde</th><th>Pris</th></tr></thead>
+				<tbody>
+					<tr><td>Bjørk</td><td>25 cm</td><td>2500,-</td></tr>
 					<tr><td>Bjørk</td><td>30 cm</td><td>2500,-</td></tr>
 					<tr><td>Bjørk</td><td>50 cm</td><td>2500,- (pr fast kubikk, m3)</td></tr>
 					<tr><td>Blanding</td><td>30 cm</td><td>2200,-</td></tr>
-					<tr><td>Hardved</td><td>30 cm</td><td>2500,-</td></tr-->
-				</table>
-				<span style="font-size:12px">
-				Volum pr enhet er 1600 liter og blir levert med tippbil eller traktor. Opptil 6 x 1600 liter pr lass.
-				Alle priser er inkl. mva. Oppgjør via bankterminal (bankkort/debit).<br><br>
-				</span>
-			</div>
-			<div class="elem">
-				<span class="under">Frakt</span><br/>
-				<span>400,- minstesats ved levering med lastebil</span>
-				<table id="#DATA-FRAKT">
-					<tr><td style="width:55%">Hurum</td><td>Mindre leveringer 200,- pr enhet (1600 liter)</td></tr>
+					<tr><td>Hardved</td><td>30 cm</td><td>2500,-</td></tr>
+				</tbody>
+			</table>
+			<p class="small">Én enhet er 1600 liter. Alle priser er inkl. mva.</p>
+		</section>
+
+		<section id="frakt">
+			<h2>Frakt</h2>
+			<figure class="wide-photo">
+				<img src="img/levering-hjullaster.jpg" alt="Hjullaster løfter en storsekk med ved" loading="lazy">
+				<figcaption>Storsekkene lastes med hjullaster og kjøres ut med tippbil eller traktor.</figcaption>
+			</figure>
+			<p>Minstesats ved levering med lastebil er 400,-.</p>
+			<table>
+				<thead><tr><th>Område</th><th>Pris</th></tr></thead>
+				<tbody>
+					<tr><td>Hurum</td><td>200,- pr enhet (1600 liter)</td></tr>
 					<tr><td>Røyken</td><td>300,- pr enhet</td></tr>
 					<tr><td>Asker og Drammen</td><td>etter avtale</td></tr>
-				</table>
+				</tbody>
+			</table>
+		</section>
+
+		<section id="sekker">
+			<h2>Ved i sekk</h2>
+			<p>Veden kan også leveres i 40- og 60-liters sekker.</p>
+			<table>
+				<thead><tr><th>Sekk</th><th>Pris</th></tr></thead>
+				<tbody>
+					<tr><td>Bjørk, 40 liter</td><td>120,-</td></tr>
+					<tr><td>Bjørk, 60 liter</td><td>150,-</td></tr>
+				</tbody>
+			</table>
+		</section>
+
+		<section id="garden">
+			<h2>Fra Holtnes Gård</h2>
+			<p>Veden pakkes på gården og lagres inne til den skal leveres.</p>
+			<div class="photos">
+				<img src="img/pakking-storsekk.jpg" alt="Ved pakkes i storsekk på pall" loading="lazy">
+				<img src="img/plasthall1000x556.jpg" alt="Storsekker med ved lagret inne i hall" loading="lazy">
 			</div>
-			<div class="elem">
-				Ved kan også leveres i 40 og 60 liters sekker.
-				<table id="#DATA-SEKKER">
-					<!--tr><td>Bjørk, 40 liter</td><td>120,-</td></tr>
-					<tr><td>Bjørk, 60 liter</td><td>150,-</td></tr-->
-				</table>
-			</div>
-			<div id="data-melding-bunn">
-				<!--div class="elem title wide" style="color:#a3241d;background-color:#fcc603;width:80%">
-				Vi er tomme for ved i &aring;r - salget av t&oslash;rr ved starter h&oslash;sten 2022
-				</div-->
-				<!--div class="elem title wide" style="color:#a3241d;background-color:#fcc603;width:80%">
-				Midlertidig stans i mottak av nye bestillinger grunnet stor pågang
-				</div-->
-				<!--div class="elem title wide" style="color:#a3241d;background-color:#fcc603;width:80%">
-				Stans i mottak av nye bestillinger da vi er utsolgt
-				</div-->
-			</div>
-			<div class="elem exwide">
-				<div style="float:left"><span class="down">tlf</span> 90 08 12 45 <span class="split">|</span></div>
-				<div style="float:left"><a href="mailto:post@holtnesved.no">post@holtnesved.no</a> <span class="split">|</span></div>
-				<div style="float:left"><span class="down">Org. Nr 869 285 102</span></div>
-			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="wrap">
+			<p><a class="big" href="tel:+4790081245">Ring 90 08 12 45</a></p>
+			<p>Holtnes Gård, Rødtangen i Hurum<br>
+			<a href="mailto:post@holtnesved.no">post@holtnesved.no</a><br>
+			Org.nr. 869 285 102</p>
 		</div>
+	</footer>
+
+	<div class="callbar">
+		<a class="call" href="tel:+4790081245"><svg><use href="#phone"/></svg>Ring 90 08 12 45</a>
 	</div>
 </body>
 </html>
